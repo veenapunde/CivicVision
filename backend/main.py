@@ -5,7 +5,6 @@ from database.database import engine, Base
 from routes.auth import router as auth_router
 from routes.image_analysis import router as image_analysis_router
 from routes.notifications import router as notifications_router
-# Apne backend/routes/ folder ke baaki routers ko yahan active karein:
 from routes.complaints import router as complaints_router
 from routes.sla import router as sla_router
 from routes.orchestrator import router as orchestrator_router
